@@ -274,6 +274,7 @@
 #resultado-verificador:empty,#resultado-verificador strong:empty,#resultado-verificador p:empty{display:none}
 #resultado-verificador p{white-space:pre-wrap;margin:6px 0 0}
 </style><style>
+main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amb-t)}
 #passos .grade-banner{width:100%;height:auto;max-height:360px;object-fit:cover;border-radius:14px;margin-bottom:26px}
 #video-previa{margin:20px 0 0} #video-previa img{display:block;width:100%;height:auto;border-radius:14px}
 #quem .grid,#jeitos .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -294,7 +295,7 @@
   <span class="manchete"><span class="l">Is your agent working twice?</span> <span class="l">Find the rule that adds overhead.</span> <span class="l"><em>Compare before you cut.</em></span></span></h1>
   <p class="lead">Audit your agent’s instructions and find out which ones may be causing it to repeat work. Use the kit’s examples and test to preserve quality while you investigate resource use.</p></div>
   <figure class="f2"><img src="../assets/banner-en.jpg" width="1280" height="720" alt="Cover of the Prompts Without Waste kit"></figure>
-  <div class="h-bot"><div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a><a class="btn ghost" href="#prova">See the measurements</a></div><ul class="fatos"><li>Free and open kit</li><li>Read-only audit</li><li>Example with measurements from five files</li></ul></div>
+  <div class="h-bot"><div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a><a class="btn ghost" href="#prova">See the measurements</a></div><ul class="fatos"><li>Free and open kit</li><li>Read-only audit</li><li>Inventory of five files</li></ul></div>
   <figure class="f1"><img src="../assets/hero.jpg" width="1400" height="788" alt="A scanner on a workbench examines a stack of instructions"></figure>
 </div></header>
 <main>
@@ -318,7 +319,7 @@
 <section id="precisa"><div class="wrap"><div class="col"><p class="sec-label">Before you start</p><h2>Your project and a representative task</h2><p>Choose a task with a result you can verify. To measure the impact, run each version in a copy of the project using the same model and acceptance criteria.</p></div></div></section>
 <section id="comecar"><div class="wrap"><div class="col"><p class="sec-label">Get started</p><h2>Copy the audit prompt</h2><p>Open the agent in your project, paste this prompt, and read the report.</p>
 <div class="pedido"><p id="pedidoTxt">Audit this project’s instructions, tools, and routines in read-only mode. Show where you found each issue and the evidence for it. Look for repeated checks, reviews after every action, rigid steps, overlapping tools, mandatory delegation, and poorly calibrated limits. Explain what each rule protects, what would be worth testing in a copy, and how to measure the results. Preserve authorization requirements and functional checks. Return the report without making any changes.</p><button type="button" id="copiar" class="btn"><span id="copiarTxt">Copy prompt</span></button><span id="aviso" role="status"></span></div>
-<p><a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/README.en.md">Open the kit and installation instructions</a> · <a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/PLAYBOOK.md">Build from scratch (in Portuguese)</a></p></div></div></section>
+<p><a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/README.en.md">Open the kit and installation instructions</a> · <a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/PLAYBOOK.md">Build from scratch (in Portuguese)</a></p><p>Tokens per accepted result = total tokens across all attempts divided by the number of accepted results.</p></div></div></section>
 <section id="video"><div class="wrap"><div class="col"><p class="sec-label">Videos</p><h2>Watch the audit step by step</h2><!-- VIDEO: entra o explicativo quando publicado --><figure id="video-previa"><img src="../assets/video-previa.jpg" loading="lazy" width="1280" height="720" alt="Video cover: Claude Code, 89% more?"></figure><p class="video-status">The walkthrough is in production.</p></div></div></section>
 <section id="prova"><div class="wrap"><div class="col"><p class="sec-label">Results</p><h2>What the experiment found and what we saw here</h2><p><strong>89% higher cost per support ticket.</strong> That was the average increase when a second model reviewed every tool call in a customer support experiment. Accuracy stayed stable. <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">Anthropic’s December 8, 2026 experiment</a>.</p>
 <p><strong>71,874 bytes across five files.</strong> The audit of the INEMA environment found an independent review rule in two layers of global instructions. The inventory measures file sizes and points to places worth investigating. <a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/AUDITORIA.md">Read the report in Portuguese</a>.</p></div></div></section>

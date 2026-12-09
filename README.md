@@ -27,6 +27,6 @@ Selecione somente os arquivos que você pretende analisar. O programa devolve ta
 1. 🧠 Escolha uma tarefa representativa e anote o que ela precisa entregar.
 2. ⚙️ Rode `python3 kit/auditar.py arquivo.md` e examine somente as linhas relevantes.
 3. 🧠 No Claude Code atualizado, use `/doctor prompt-audit` na sessão do projeto. Peça somente o diagnóstico e rejeite edições. Em um agente próprio construído com Claude Platform, `/claude-api prompt-audit` examina prompts e descrições de ferramentas e `/claude-api harness-audit` examina a implementação ao redor do modelo.
-   No ambiente auditado, o comando oficial ficou sem resposta no prazo. O inventário local e o pedido de DICAS.md permitem seguir com o diagnóstico.
+   No ambiente auditado, a primeira tentativa excedeu o prazo e a segunda retornou um relatório. O inventário local e o pedido de DICAS.md permitem seguir com o diagnóstico.
 4. 🧠 Escolha uma hipótese, reescreva uma regra em uma cópia e use a mesma entrada nas duas versões.
 5. ⚙️ Preencha `kit/comparacao.csv` com todas as tentativas. Compare acertos, tempo, chamadas e consumo por resultado aprovado. Use a medição disponível no seu plano ou no seu ambiente.

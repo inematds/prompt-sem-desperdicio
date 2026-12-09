@@ -18,8 +18,15 @@ Foram inspecionados os arquivos de instrução e o índice de memória acessíve
 - **Ênfase.** Foram marcadas seis linhas de ênfase em cada instrução global pela busca de termos em caixa alta. Leia o contexto antes de tratar um termo como excesso. Várias dessas regras protegem autorizações e limites reais.
 - **Tempo.** As duas instruções globais mencionam limites de execução. A visibilidade do tempo restante durante o trabalho exige observar uma execução. Isso ficou fora da inspeção estática.
 
-O comando oficial `/doctor prompt-audit` foi tentado no Claude Code 2.1.340 em modo de planejamento, com ferramentas de edição indisponíveis. A tentativa não retornou relatório em 150 segundos. Os achados aqui vêm do inventário local e da leitura das regras. A auditoria não executou o A/B nem mediu economia na assinatura.
-Os hashes SHA-256 dos cinco arquivos conferidos antes e depois foram idênticos.
+## O que o comando oficial apontou
+
+A segunda execução do `/doctor prompt-audit /caminho/do/projeto` no Claude Code 2.1.340, com Sonnet 5.5, entregou um parecer para a pasta WiFi. Usamos modo de planejamento, sem ferramentas de edição disponíveis. A primeira tentativa excedeu o prazo de 150 segundos. A segunda usou prazo maior e o modelo explícito. O parecer ficou no ambiente local.
+
+- Há duas frases de estado datadas no guia do projeto. Ambas existem e poderiam ser substituídas por um apontador para o documento que acompanha o estado. O parecer não checou se os estados já mudaram.
+- Uma nota de sessão antiga fica dentro da pasta de trabalho do agente. Confirmamos que o arquivo existe. Antes de arquivar, seria preciso verificar se alguma rotina ainda o consulta ou carrega.
+- Uma amostra das primeiras linhas do histórico de lições mistura regras duráveis e relatos de incidentes. Vale testar carregar a regra perto da rotina e abrir o histórico quando ele for necessário.
+
+O parecer se restringiu à pasta do projeto e inclui pistas, não medições de custo. O inventário local cobriu também as instruções globais e o índice de memória. Os hashes SHA-256 dos cinco arquivos inventariados foram iguais antes e depois. A auditoria não executou o A/B nem mediu economia na assinatura.
 
 ## O próximo teste
 

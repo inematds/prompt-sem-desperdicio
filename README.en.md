@@ -27,6 +27,6 @@ Select only the files you intend to analyze. The program reports file sizes, has
 1. 🧠 Choose a representative task and write down what it needs to deliver.
 2. ⚙️ Run `python3 kit/auditar.py arquivo.md` and review only the relevant lines.
 3. 🧠 In an up-to-date version of Claude Code, run `/doctor prompt-audit` in the project session. Ask for a diagnosis only and decline any edits. For a custom agent built with Claude Platform, `/claude-api prompt-audit` reviews prompts and tool descriptions, and `/claude-api harness-audit` reviews the implementation around the model.
-   In the audited environment, the official command did not return within the time limit. The local inventory and the prompt in DICAS.md can be used to continue.
+   In the audited environment, the first run timed out and the second returned a report. The local inventory and the prompt in DICAS.md can be used to continue.
 4. 🧠 Pick a hypothesis, rewrite one rule in a copy, and use the same input for both versions.
 5. ⚙️ Record every attempt in `kit/comparacao.csv`. Compare successful outcomes, elapsed time, calls, and usage per accepted result. Use the metrics available on your plan or in your environment.

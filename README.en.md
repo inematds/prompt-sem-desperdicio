@@ -11,6 +11,24 @@ A kit for Claude Code and Codex users who want to identify which instructions le
 - [Build and measure from scratch](PLAYBOOK.md)
 - [Comparison spreadsheet](kit/comparacao.csv)
 
+## What’s in the kit
+
+This kit helps you find the rules that make Claude Code or Codex repeat work and test a better version before changing anything. Here’s what you get:
+
+**The main pieces**
+
+- **[Instruction inventory](kit/auditar.py)**: reads the files you choose and shows their size and the lines with signs of excess, so you can evaluate them.
+- **[Audit prompt to copy (in Portuguese)](DICAS.md)**: asks the agent for a report with evidence, risks, and tests, without applying any changes.
+- **[Table of eight anti-patterns (in Portuguese)](DICAS.md)**: shows eight habits that can create waste, what to try instead, and what to keep.
+- **[Comparison spreadsheet](kit/comparacao.csv)**: comes with ready-made columns for you to record acceptance, time, calls, tokens (processed text), and cost.
+
+**What else is included**
+
+- **[First diagnosis guide (in Portuguese)](PLAYBOOK.md)**: teaches you how to prepare the copies, compare the original rule with the new one, and decide which one stays.
+- **[Rewrite example (in Portuguese)](DICAS.md)**: compares an overblown rule with a clearer version that keeps approval for risky actions.
+- **[Practice file](exemplos/CLAUDE.md)**: comes with overblown rules and a candidate version, so you can test the inventory before using your own files.
+- **[Demonstrated audit (in Portuguese)](AUDITORIA.md)**: shows what a real read of five files found and what still needs to be measured.
+
 ## Setup
 
 Use Python 3.9 or later. Run the following commands from the repository folder.

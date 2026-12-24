@@ -11,6 +11,24 @@ Um kit para quem usa Claude Code ou Codex e quer descobrir quais instruções ge
 - [Construir e medir do zero](PLAYBOOK.md)
 - [Planilha de comparação](kit/comparacao.csv)
 
+## O que vem no kit
+
+Este kit serve para você achar as regras que fazem o Claude Code ou o Codex repetir trabalho e testar uma versão melhor antes de mudar qualquer coisa. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Inventário de instruções](kit/auditar.py)**: lê os arquivos que você escolhe e mostra o tamanho e as linhas com sinais de excesso, para você avaliar.
+- **[Pedido de auditoria para copiar](DICAS.md)**: pede ao agente um relatório com evidências, riscos e testes, sem aplicar nenhuma mudança.
+- **[Tabela de oito antipadrões](DICAS.md)**: mostra oito hábitos que podem gerar desperdício, o que experimentar no lugar e o que preservar.
+- **[Planilha de comparação](kit/comparacao.csv)**: traz as colunas prontas para você anotar aprovação, tempo, chamadas, tokens (texto processado) e custo.
+
+**O que vem junto**
+
+- **[Manual do primeiro diagnóstico](PLAYBOOK.md)**: ensina a preparar as cópias, comparar a regra original com a nova e decidir qual fica.
+- **[Exemplo de reescrita](DICAS.md)**: compara uma regra exagerada com uma versão mais clara, que mantém a aprovação para ações de risco.
+- **[Arquivo de treino](exemplos/CLAUDE.md)**: traz regras exageradas e uma versão candidata, para você testar o inventário antes de usar os seus arquivos.
+- **[Auditoria demonstrada](AUDITORIA.md)**: mostra o que uma leitura real de cinco arquivos encontrou e o que ainda precisa ser medido.
+
 ## Instalação técnica
 
 Python 3.9 ou posterior. Execute na pasta deste repositório:

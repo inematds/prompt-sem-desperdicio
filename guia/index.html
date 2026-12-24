@@ -287,7 +287,7 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
 </head><body>
 <div class="topo"><div class="wrap">
   <span class="marca"><a class="logo" href="#top">Prompt sem Desperdício</a><span class="sep" aria-hidden="true">|</span><a class="inema" href="https://inema.club">INEMA.CLUB</a></span>
-  <nav class="menu" aria-label="Seções"><a href="#jeitos">Dicas</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">Dicas</a><a href="#kit">O que vem no kit</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="page" href="./">PT</a><a href="./en/">EN</a><a href="./es/">ES</a></span>
 </div></div>
 <header class="hero" id="top"><div class="wrap">
@@ -299,7 +299,7 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
   <figure class="f1"><img src="assets/hero.jpg" width="1400" height="788" alt="Scanner em uma bancada analisa uma pilha de instruções"></figure>
 </div></header>
 <main>
-<section id="resumo"><div class="wrap"><div class="col"><p class="sec-label">Em uma frase</p><h2>Veja onde o agente repete trabalho</h2><p>Você usa o Claude Code ou o Codex, revisa suas regras e recebe <strong>um diagnóstico com evidências</strong> antes de editar qualquer coisa. O kit reúne perguntas de auditoria, exemplos de reescrita e uma planilha para comparar resultados. Você pode começar copiando o pedido para o agente que já usa.</p></div></div></section>
+<section id="resumo"><div class="wrap"><div class="col"><p class="kicker sec-label">Para que serve este kit</p><h2>Veja onde o agente repete trabalho</h2><p>Você usa o Claude Code ou o Codex, revisa suas regras e recebe <strong>um diagnóstico com evidências</strong> antes de editar qualquer coisa. O kit reúne perguntas de auditoria, exemplos de reescrita e uma planilha para comparar resultados. Você pode começar copiando o pedido para o agente que já usa.</p></div></div></section>
 <section id="quem"><div class="wrap"><p class="sec-label">Para quem</p><h2>Quem escreve regras ou opera agentes</h2><div class="grid">
 <article class="card"><h3>Você usa um agente no seu projeto</h3><p>Use o pedido de auditoria para achar exigências antigas e entender a que servem.</p></article>
 <article class="card"><h3>Você mantém um fluxo de trabalho</h3><p>Use o roteiro de teste para medir uma mudança de instrução, ferramenta ou delegação.</p></article>
@@ -317,6 +317,32 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
 <p><a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/DICAS.md">Ler o catálogo completo de dicas e exemplos em português</a></p></div></section>
 <section id="importantes"><div class="wrap"><div class="col"><p class="sec-label">Questões importantes</p><h2>Que regras precisam ficar?</h2><p>Permissões, confirmações, validações funcionais e limites reais têm uma função. Antes de encurtar uma regra, registre a falha que ela evita. Uma etapa previsível pode virar teste automático. Uma exigência específica de uma rotina pode ficar perto dela.</p></div></div></section>
 <section id="precisa"><div class="wrap"><div class="col"><p class="sec-label">Antes de começar</p><h2>Seu projeto e uma tarefa representativa</h2><p>Escolha uma tarefa cujo resultado você consegue conferir. Se quiser medir, rode cada versão em uma cópia com o mesmo modelo e o mesmo critério de aceite.</p></div></div></section>
+<section id="kit"><div class="wrap">
+<p class="kicker sec-label">O que vem no kit</p>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você achar as regras que fazem o Claude Code ou o Codex repetir trabalho e testar uma versão melhor antes de mudar qualquer coisa. Para isso, você recebe tudo o que está na lista abaixo. O kit é grátis; o inventário roda no seu computador com Python 3.9 ou mais novo, e o pedido de auditoria vai no agente que você já usa.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Inventário de instruções</strong><span>lê os arquivos que você escolhe e mostra o tamanho e as linhas com sinais de excesso, para você avaliar.</span></div></li>
+<li><div><strong>Pedido de auditoria para copiar</strong><span>pede ao agente um relatório com evidências, riscos e testes, sem aplicar nenhuma mudança.</span></div></li>
+<li><div><strong>Tabela de oito antipadrões</strong><span>mostra oito hábitos que podem gerar desperdício, o que experimentar no lugar e o que preservar.</span></div></li>
+<li><div><strong>Planilha de comparação</strong><span>traz as colunas prontas para você anotar aprovação, tempo, chamadas, tokens (texto processado) e custo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Manual do primeiro diagnóstico</strong><span>ensina a preparar as cópias, comparar a regra original com a nova e decidir qual fica.</span></div></li>
+<li><div><strong>Exemplo de reescrita</strong><span>compara uma regra exagerada com uma versão mais clara, que mantém a aprovação para ações de risco.</span></div></li>
+<li><div><strong>Arquivo de treino</strong><span>traz regras exageradas e uma versão candidata, para você testar o inventário antes de usar os seus arquivos.</span></div></li>
+<li><div><strong>Auditoria demonstrada</strong><span>mostra o que uma leitura real de cinco arquivos encontrou e o que ainda precisa ser medido.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap"><div class="col"><p class="sec-label">Na prática</p><h2>Copie o pedido de auditoria</h2><p>Abra o agente no projeto, cole este pedido e leia o relatório.</p>
 <div class="pedido"><p id="pedidoTxt">Audite as instruções, ferramentas e rotinas deste projeto em modo somente leitura. Mostre o local e a evidência de cada achado. Procure verificações repetidas, revisão a cada ação, passos rígidos, ferramentas sobrepostas, delegação obrigatória e limites mal calibrados. Explique o que cada regra protege, o que valeria testar em uma cópia e como medir. Preserve autorizações e verificações funcionais. Separe o que observou, o que é hipótese e o que depende de medição. Cite arquivo e linha sem copiar dados privados. Devolva o relatório sem aplicar mudanças.</p><button type="button" id="copiar" class="btn"><span id="copiarTxt">Copiar pedido</span></button><span id="aviso" role="status"></span></div>
 <p><a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/README.md">Abrir o kit e a instalação técnica</a> · <a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/PLAYBOOK.md">Construir do zero (em português)</a></p><p>Tokens por entrega aprovada = tokens de todas as tentativas divididos pelo número de entregas aprovadas.</p></div></div></section>

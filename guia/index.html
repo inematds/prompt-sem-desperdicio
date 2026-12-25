@@ -316,6 +316,25 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
 <article class="card"><h3>Limites mal calibrados</h3><p>Mostre o tempo restante, ajuste o orçamento ao modelo e à tarefa e troque advertências genéricas por condições concretas.</p></article></div>
 <p><a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/DICAS.md">Ler o catálogo completo de dicas e exemplos em português</a></p></div></section>
 <section id="importantes"><div class="wrap"><div class="col"><p class="sec-label">Questões importantes</p><h2>Que regras precisam ficar?</h2><p>Permissões, confirmações, validações funcionais e limites reais têm uma função. Antes de encurtar uma regra, registre a falha que ela evita. Uma etapa previsível pode virar teste automático. Uma exigência específica de uma rotina pode ficar perto dela.</p></div></div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker sec-label">Quanto custa</p>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são gratuitos. Para a auditoria e os testes, você precisa ter acesso ao Claude Code ou ao Codex, e o uso gasta o limite do seu plano. O inventário em Python roda no seu computador sem gastar IA. Confira o preço do plano no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Lê suas regras, entrega o diagnóstico e executa a tarefa de teste nas duas versões. Tudo isso gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O inventário em Python lê os arquivos que você escolhe e aponta linhas suspeitas. Roda no seu computador, sem internet e sem chave.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Fazer o inventário dos arquivos de regras</td><td data-l="Quem faz">⚙️ Programa em Python</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Colar o pedido de auditoria e receber o relatório</td><td data-l="Quem faz">🧠 Claude Code ou Codex</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Escolher uma regra e preparar a versão candidata em uma cópia</td><td data-l="Quem faz">🙋 Você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Rodar a mesma tarefa com a regra original e com a candidata</td><td data-l="Quem faz">🧠 Claude Code ou Codex</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Anotar os resultados na planilha e decidir qual regra fica</td><td data-l="Quem faz">🙋 Você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O que mais pesa é o teste: cada tentativa repete a tarefa inteira nas duas versões. Se o seu acesso à IA for cobrado por uso, essas repetições também entram na conta.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap"><div class="col"><p class="sec-label">Antes de começar</p><h2>Seu projeto e uma tarefa representativa</h2><p>Escolha uma tarefa cujo resultado você consegue conferir. Se quiser medir, rode cada versão em uma cópia com o mesmo modelo e o mesmo critério de aceite.</p></div></div></section>
 <section id="kit"><div class="wrap">
 <p class="kicker sec-label">O que vem no kit</p>

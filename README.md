@@ -11,6 +11,13 @@ Um kit para quem usa Claude Code ou Codex e quer descobrir quais instruções ge
 - [Construir e medir do zero](PLAYBOOK.md)
 - [Planilha de comparação](kit/comparacao.csv)
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Para a auditoria e os testes, você precisa ter acesso ao Claude Code ou ao Codex, e o uso gasta o limite do seu plano. O inventário em Python roda no seu computador sem gastar IA. Confira o preço do plano no site oficial.
+
+- **🧠 IA:** Lê suas regras, entrega o diagnóstico e executa a tarefa de teste nas duas versões. Tudo isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O inventário em Python lê os arquivos que você escolhe e aponta linhas suspeitas. Roda no seu computador, sem internet e sem chave.
+
 ## O que vem no kit
 
 Este kit serve para você achar as regras que fazem o Claude Code ou o Codex repetir trabalho e testar uma versão melhor antes de mudar qualquer coisa. Para isso, você recebe:

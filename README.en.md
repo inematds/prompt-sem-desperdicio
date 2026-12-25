@@ -11,6 +11,13 @@ A kit for Claude Code and Codex users who want to identify which instructions le
 - [Build and measure from scratch](PLAYBOOK.md)
 - [Comparison spreadsheet](kit/comparacao.csv)
 
+## How much it costs
+
+The guide and the kit are free. For the audit and the tests, you need access to Claude Code or Codex, and usage counts against your plan's limit. The Python inventory runs on your computer without using any AI. Check the plan's price on the official website.
+
+- **🧠 AI:** Reads your rules, delivers the assessment, and runs the test task in both versions. All of this counts against your plan's limit.
+- **⚙️ Software, no AI:** The Python inventory reads the files you choose and flags suspicious lines. It runs on your computer, with no internet and no API key.
+
 ## What’s in the kit
 
 This kit helps you find the rules that make Claude Code or Codex repeat work and test a better version before changing anything. Here’s what you get:
